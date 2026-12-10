@@ -89,6 +89,12 @@ Everything profiled for Imgur is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Imgur Agentic Access](https://apis.io/agentic-access/imgur/imgur-agentic-access/)
+
 #### JSON Schema (7)
 
 The data models the API reads and writes.
@@ -151,6 +157,21 @@ Postman and Open Collection request collections.
 - [Imgur Tags API](https://apis.io/collections/imgur/open-imgur-tags-api/)
 - [Imgur Topic API](https://apis.io/collections/imgur/open-imgur-topic-api/)
 
+#### Overlays (10)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Imgur Account Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-account-api-phrasing-overlay/)
+- [Imgur Album Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-album-api-phrasing-overlay/)
+- [Imgur Auth Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-auth-api-phrasing-overlay/)
+- [Imgur Comment Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-comment-api-phrasing-overlay/)
+- [Imgur Gallery Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-gallery-api-phrasing-overlay/)
+- [Imgur Image Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-image-api-phrasing-overlay/)
+- [Imgur Memegen Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-memegen-api-phrasing-overlay/)
+- [Imgur Notification Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-notification-api-phrasing-overlay/)
+- [Imgur Tags Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-tags-api-phrasing-overlay/)
+- [Imgur Topic Api Phrasing Overlay](https://apis.io/overlays/imgur/imgur-topic-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -158,11 +179,18 @@ Spectral rulesets for the provider's contracts.
 - [Imgur — jsonschema rules](https://apis.io/rules/imgur/imgur-jsonschema-spectral-rules/)
 - [Imgur API Rules](https://apis.io/rules/imgur/imgur-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Imgur Authentication](https://apis.io/security/imgur/imgur-authentication/)
 - [Imgur Domain Security](https://apis.io/security/imgur/imgur-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Imgur Scopes](https://apis.io/scopes/imgur/imgur-scopes/)
 
 #### Plans and pricing (1)
 
@@ -193,21 +221,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://imgur.com/tos)
 - [Privacy policy](https://imgur.com/privacy)
 - [GitHub](https://github.com/Imgur)
+- [Status](https://status.imgur.com/)
 
 ## API Evangelist rating
 
-**Kin Score 46.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 62.0 |
+| Discoverability | 66.1 |
+| Contract quality | 67.5 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 42.1 |
+| Access clarity | 48.9 |
 
-**Agent readiness 21.2** — agent-aware
+**Agent readiness 20.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -232,8 +261,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/imgur/](https://apis.io/providers/imgur/).
 
